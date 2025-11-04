@@ -1,0 +1,638 @@
+[
+  {
+    "id": 1,
+    "question": "Which Python module is used for networking on a LAN?",
+    "options": {
+      "a": "os",
+      "b": "socket",
+      "c": "json",
+      "d": "threading"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 2,
+    "question": "What function is used to convert a string to bytes before sending data over a socket?",
+    "options": {
+      "a": "byte()",
+      "b": "str.to_bytes()",
+      "c": "encode()",
+      "d": "str.byte()"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 3,
+    "question": "In the server code, what is the purpose of the 'threading' module?",
+    "options": {
+      "a": "To encrypt data",
+      "b": "To compress data",
+      "c": "To handle multiple client connections simultaneously",
+      "d": "To manage file I/O"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 4,
+    "question": "Which protocol is typically used for socket connections that guarantee delivery?",
+    "options": {
+      "a": "UDP",
+      "b": "ICMP",
+      "c": "TCP",
+      "d": "ARP"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 5,
+    "question": "What does LAN stand for?",
+    "options": {
+      "a": "Long Area Network",
+      "b": "Local Access Node",
+      "c": "Local Area Network",
+      "d": "Limited Address Network"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 6,
+    "question": "Which socket constant represents IPv4 addressing?",
+    "options": {
+      "a": "AF_INET6",
+      "b": "SOCK_STREAM",
+      "c": "AF_INET",
+      "d": "SOCK_DGRAM"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 7,
+    "question": "What is the result of '5' + '5' in Python?",
+    "options": {
+      "a": "10",
+      "b": "55",
+      "c": "Error",
+      "d": "25"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 8,
+    "question": "Which data structure uses key-value pairs in Python?",
+    "options": {
+      "a": "List",
+      "b": "Tuple",
+      "c": "Set",
+      "d": "Dictionary"
+    },
+    "answer": "d",
+    "points": 10
+  },
+  {
+    "id": 9,
+    "question": "What is the purpose of the 'bind()' method in a server socket?",
+    "options": {
+      "a": "Connect to a client",
+      "b": "Start listening",
+      "c": "Associate the socket with an IP address and port",
+      "d": "Send data"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 10,
+    "question": "What command is used to install third-party Python packages?",
+    "options": {
+      "a": "python install",
+      "b": "pip install",
+      "c": "get-package",
+      "d": "import-module"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 11,
+    "question": "The port number 80 is primarily used by which service?",
+    "options": {
+      "a": "FTP",
+      "b": "Telnet",
+      "c": "HTTP",
+      "d": "SMTP"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 12,
+    "question": "Which loop structure in Python is typically used for iterating over items in a list?",
+    "options": {
+      "a": "while loop",
+      "b": "do-while loop",
+      "c": "for loop",
+      "d": "repeat loop"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 13,
+    "question": "What is the default return value of a Python function that doesn't use a return statement?",
+    "options": {
+      "a": "0",
+      "b": "None",
+      "c": "True",
+      "d": "Null"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 14,
+    "question": "In networking, what does the term 'latency' refer to?",
+    "options": {
+      "a": "Bandwidth speed",
+      "b": "Delay before a transfer of data begins following an instruction",
+      "c": "Data corruption rate",
+      "d": "Size of the data packet"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 15,
+    "question": "Which module did you use to load the quiz questions from a file?",
+    "options": {
+      "a": "fileio",
+      "b": "os",
+      "c": "json",
+      "d": "socket"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 16,
+    "question": "Which of these is a Python data type?",
+    "options": {
+      "a": "char",
+      "b": "float",
+      "c": "double",
+      "d": "long"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 17,
+    "question": "The '127.0.0.1' IP address is commonly known as what?",
+    "options": {
+      "a": "Gateway address",
+      "b": "Broadcast address",
+      "c": "Loopback address",
+      "d": "Subnet mask"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 18,
+    "question": "What is the maximum number of concurrent client connections a thread-based server can handle?",
+    "options": {
+      "a": "Exactly 1",
+      "b": "Limited by the server's CPU and memory",
+      "c": "Exactly 100",
+      "d": "Limited by the speed of light"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 19,
+    "question": "Which operator is used for exponentiation in Python?",
+    "options": {
+      "a": "^",
+      "b": "**",
+      "c": "//",
+      "d": "%"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 20,
+    "question": "In `client.py`, what is the purpose of `client.connect((SERVER_IP, PORT))`?",
+    "options": {
+      "a": "To listen for incoming connections",
+      "b": "To establish a connection with the server",
+      "c": "To send the first data packet",
+      "d": "To set the client's local port"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 21,
+    "question": "What does a colon (:) indicate in Python function or block definitions?",
+    "options": {
+      "a": "The end of the block",
+      "b": "The start of the block of code",
+      "c": "Type hinting",
+      "d": "A function call"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 22,
+    "question": "Which command-line argument is used to run a Python script?",
+    "options": {
+      "a": "run script.py",
+      "b": "execute script.py",
+      "c": "python script.py",
+      "d": "start script.py"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 23,
+    "question": "What is the primary function of a router in a LAN?",
+    "options": {
+      "a": "Assign IP addresses",
+      "b": "Filter spam emails",
+      "c": "Connect different networks and direct traffic",
+      "d": "Provide power over Ethernet"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 24,
+    "question": "What is the output of `type([1, 2])` in Python?",
+    "options": {
+      "a": "<class 'array'>",
+      "b": "<class 'list'>",
+      "c": "<class 'tuple'>",
+      "d": "<class 'set'>"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 25,
+    "question": "Which layer of the OSI model does TCP operate at?",
+    "options": {
+      "a": "Network Layer",
+      "b": "Physical Layer",
+      "c": "Application Layer",
+      "d": "Transport Layer"
+    },
+    "answer": "d",
+    "points": 10
+  },
+  {
+    "id": 26,
+    "question": "What is the file extension for a Python script?",
+    "options": {
+      "a": ".p",
+      "b": ".pyt",
+      "c": ".py",
+      "d": ".psc"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 27,
+    "question": "What does the 'recv()' method in the socket module do?",
+    "options": {
+      "a": "Sends data",
+      "b": "Closes the socket",
+      "c": "Receives data",
+      "d": "Accepts a connection"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 28,
+    "question": "The use of `if __name__ == '__main__':` prevents code from running when?",
+    "options": {
+      "a": "When the script is imported as a module",
+      "b": "When the script is run directly",
+      "c": "When a function is called",
+      "d": "During debugging"
+    },
+    "answer": "a",
+    "points": 10
+  },
+  {
+    "id": 29,
+    "question": "Which port range is generally available for user applications (non-privileged)?",
+    "options": {
+      "a": "0-1023",
+      "b": "1024-49151",
+      "c": "49152-65535",
+      "d": "1-100"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 30,
+    "question": "What does the `break` statement do in a loop?",
+    "options": {
+      "a": "Skips the current iteration",
+      "b": "Ends the loop entirely",
+      "c": "Restarts the loop",
+      "d": "Raises an error"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 31,
+    "question": "What is the primary advantage of using JSON for data exchange over sockets?",
+    "options": {
+      "a": "It's faster than binary",
+      "b": "It's human-readable and easily parsed by many languages",
+      "c": "It's mandatory for all TCP connections",
+      "d": "It provides encryption"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 32,
+    "question": "Which of these is immutable in Python?",
+    "options": {
+      "a": "List",
+      "b": "Dictionary",
+      "c": "Tuple",
+      "d": "Set"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 33,
+    "question": "What does '0.0.0.0' signify when binding a server socket?",
+    "options": {
+      "a": "The loopback address",
+      "b": "Listen only on IPv6",
+      "c": "Listen on all available network interfaces",
+      "d": "An invalid address"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 34,
+    "question": "Who is the creator of the Python language?",
+    "options": {
+      "a": "James Gosling",
+      "b": "Guido van Rossum",
+      "c": "Bjarne Stroustrup",
+      "d": "Linus Torvalds"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 35,
+    "question": "What does encapsulation mean in Object-Oriented Programming (OOP)?",
+    "options": {
+      "a": "Hiding implementation details and data within an object",
+      "b": "Creating new classes from existing ones",
+      "c": "Allowing objects to take on many forms",
+      "d": "Writing code in blocks"
+    },
+    "answer": "a",
+    "points": 10
+  },
+  {
+    "id": 36,
+    "question": "The `accept()` method on a server socket returns two things. What are they?",
+    "options": {
+      "a": "Port and IP",
+      "b": "Data and size",
+      "c": "New socket object and address tuple",
+      "d": "Client name and status"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 37,
+    "question": "Which networking device operates at the Data Link layer (Layer 2)?",
+    "options": {
+      "a": "Router",
+      "b": "Hub",
+      "c": "Switch",
+      "d": "Modem"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 38,
+    "question": "Which term describes converting Python objects into a JSON string?",
+    "options": {
+      "a": "Parsing",
+      "b": "Deserialization",
+      "c": "Encoding",
+      "d": "Serialization (Dumping)"
+    },
+    "answer": "d",
+    "points": 10
+  },
+  {
+    "id": 39,
+    "question": "What keyword is used to define a function in Python?",
+    "options": {
+      "a": "function",
+      "b": "def",
+      "c": "func",
+      "d": "define"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 40,
+    "question": "If you send 2048 bytes of data, how many times will the client likely need to call `recv(1024)`?",
+    "options": {
+      "a": "Once",
+      "b": "Twice",
+      "c": "Three times",
+      "d": "It depends on the network"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 41,
+    "question": "What city is the Eiffel Tower located in?",
+    "options": {
+      "a": "London",
+      "b": "Rome",
+      "c": "Paris",
+      "d": "Berlin"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 42,
+    "question": "What is the chemical symbol for Gold?",
+    "options": {
+      "a": "Ag",
+      "b": "Au",
+      "c": "Fe",
+      "d": "Gd"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 43,
+    "question": "Which planet is known as the 'Red Planet'?",
+    "options": {
+      "a": "Venus",
+      "b": "Mars",
+      "c": "Jupiter",
+      "d": "Saturn"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 44,
+    "question": "What does CPU stand for?",
+    "options": {
+      "a": "Central Process Unit",
+      "b": "Control Primary Unit",
+      "c": "Central Processing Unit",
+      "d": "Core Power Usage"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 45,
+    "question": "Which built-in function is used to get input from the user in Python?",
+    "options": {
+      "a": "get_input()",
+      "b": "read()",
+      "c": "input()",
+      "d": "console()"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 46,
+    "question": "What type of error occurs when Python code is syntactically correct but performs an impossible operation (like dividing by zero)?",
+    "options": {
+      "a": "SyntaxError",
+      "b": "LogicError",
+      "c": "RuntimeError",
+      "d": "NameError"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 47,
+    "question": "The process of converting code into an executable form is called:",
+    "options": {
+      "a": "Debugging",
+      "b": "Compiling",
+      "c": "Executing",
+      "d": "Interpreting"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 48,
+    "question": "What keyword is used to handle exceptions in Python?",
+    "options": {
+      "a": "try-catch",
+      "b": "try-except",
+      "c": "check-error",
+      "d": "if-error"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 49,
+    "question": "In the `handle_client` function, what is the 'addr' variable when a connection is accepted?",
+    "options": {
+      "a": "The server's IP",
+      "b": "The client's IP and port tuple",
+      "c": "The size of the data received",
+      "d": "The name of the client thread"
+    },
+    "answer": "b",
+    "points": 10
+  },
+  {
+    "id": 50,
+    "question": "The `finally` block in exception handling is executed when?",
+    "options": {
+      "a": "Only if an exception occurs",
+      "b": "Only if no exception occurs",
+      "c": "Always, regardless of whether an exception occurred or not",
+      "d": "Only when the program terminates"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 51,
+    "question": "The primary goal of the OSI model is to:",
+    "options": {
+      "a": "Define hardware standards",
+      "b": "Reduce network latency",
+      "c": "Standardize network communication into layers",
+      "d": "Improve Wi-Fi signal strength"
+    },
+    "answer": "c",
+    "points": 10
+  },
+  {
+    "id": 52,
+    "question": "Which of these is a fast, connectionless protocol that does not guarantee delivery?",
+    "options": {
+      "a": "TCP",
+      "b": "SSH",
+      "c": "HTTP",
+      "d": "UDP"
+    },
+    "answer": "d",
+    "points": 10
+  },
+  {
+    "id": 53,
+    "question": "What is the typical starting index of a list or tuple in Python?",
+    "options": {
+      "a": "1",
+      "b": "0",
+      "c": "-1",
+      "d": "Any integer"
+    },
+    "answer": "b",
+    "points": 10
+  }
+]
